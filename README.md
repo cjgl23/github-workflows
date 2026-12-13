@@ -17,7 +17,7 @@ Consumer repositories **must pin the reusable workflow to a full 40-character co
 ```yaml
 jobs:
   ci:
-    uses: cjgl23/github-workflows/.github/workflows/ci.yml@0123456789abcdef0123456789abcdef01234567
+    uses: cjgl23/github-workflows/.github/workflows/ci.yml@FULL_40_CHARACTER_SHA
 ```
 
 Do not use `@main` or a movable tag for private repositories.
