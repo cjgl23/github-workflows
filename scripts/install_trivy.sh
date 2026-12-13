@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-VERSION="0.73.0"
-EXPECTED_SHA256="2edd39da482bb4e9831962487b68f68e3928ec3137794757f54d00383d79547b"
+VERSION="0.77.0"
+EXPECTED_SHA256="c9504e6ff8184b91e8e7266c84ad8538f76347f1e5488e07cb083855883cd9a6"
 DEST="${1:-${RUNNER_TEMP:-/tmp}/trivy-bin}"
 ARCHIVE="${RUNNER_TEMP:-/tmp}/trivy_${VERSION}_Linux-64bit.tar.gz"
 URL="https://github.com/aquasecurity/trivy/releases/download/v${VERSION}/trivy_${VERSION}_Linux-64bit.tar.gz"
